@@ -23,20 +23,20 @@
   "camel_k82rekh2vgwlrep": {
     "channelName": "Houston Dynamo vs San Jose Earthquakes",
     "contentType": "event_solo",
-    "description": "29/11 02:30 WIB | United States Major League Soccer",
+    "description": "🔴 LIVE 1st Half (1-0) | United States Major League Soccer",
     "leagueName": "United States Major League Soccer",
     "sportName": "Sepak Bola",
     "team1Name": "Houston Dynamo",
     "team2Name": "San Jose Earthquakes",
     "team1Logo": "https://img.thesports.com/football/team/2d21e6bbd505075b1bc6df8b5a887e8f.png",
     "team2Logo": "https://img.thesports.com/football/team/7079d708b4e391c0c26b20da7b2fb32c.png",
-    "endTime": 1795903200000,
+    "endTime": 1795903800000,
     "linkedChannelId": "camel_k82rekh2vgwlrep",
     "logoUrl": "https://iili.io/oBuL8QI.png",
     "order": 2,
     "playerType": "internal",
     "referer": "https://www.camel1.tv/",
-    "startTime": 1795894200000,
+    "startTime": 1795894800000,
     "streamUrl": "https://www.camel1.tv/football/match-houston-dynamo-vs-san-jose-earthquakes/live/k82rekh2vgwlrep",
     "vip": false,
     "userAgent": "Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Mobile Safari/537.36"
@@ -44,7 +44,7 @@
   "camel_jw2r09hkdjezrz8": {
     "channelName": "Paris Saint Germain vs Lorient",
     "contentType": "event_solo",
-    "description": "29/11 02:45 WIB | French Ligue 1",
+    "description": "🔴 LIVE 1st Half (0-0) | French Ligue 1",
     "leagueName": "French Ligue 1",
     "sportName": "Sepak Bola",
     "team1Name": "Paris Saint Germain",
@@ -65,7 +65,7 @@
   "camel_1l4rjnh9p071m7v": {
     "channelName": "KVSK Lommel vs Zulte-Waregem",
     "contentType": "event_solo",
-    "description": "29/11 02:45 WIB | Belgian Pro League",
+    "description": "🔴 LIVE 1st Half (0-0) | Belgian Pro League",
     "leagueName": "Belgian Pro League",
     "sportName": "Sepak Bola",
     "team1Name": "KVSK Lommel",
@@ -86,7 +86,7 @@
   "camel_318q66hxd493qo9": {
     "channelName": "Havre Athletic Club vs RC Strasbourg Alsace",
     "contentType": "event_solo",
-    "description": "29/11 02:45 WIB | French Ligue 1",
+    "description": "🔴 LIVE 1st Half (0-0) | French Ligue 1",
     "leagueName": "French Ligue 1",
     "sportName": "Sepak Bola",
     "team1Name": "Havre Athletic Club",
@@ -107,7 +107,7 @@
   "camel_965mkyhk9xvnr1g": {
     "channelName": "RC Sporting Charleroi vs SK Beveren",
     "contentType": "event_solo",
-    "description": "29/11 02:45 WIB | Belgian Pro League",
+    "description": "🔴 LIVE 1st Half (0-0) | Belgian Pro League",
     "leagueName": "Belgian Pro League",
     "sportName": "Sepak Bola",
     "team1Name": "RC Sporting Charleroi",
@@ -128,7 +128,7 @@
   "camel_dn1m1ghld35dmoe": {
     "channelName": "Le Mans vs LOSC Lille",
     "contentType": "event_solo",
-    "description": "29/11 02:45 WIB | French Ligue 1",
+    "description": "🔴 LIVE 1st Half (0-0) | French Ligue 1",
     "leagueName": "French Ligue 1",
     "sportName": "Sepak Bola",
     "team1Name": "Le Mans",
@@ -149,7 +149,7 @@
   "camel_l5ergph4jezxr8k": {
     "channelName": "OGC Nice vs Troyes",
     "contentType": "event_solo",
-    "description": "29/11 02:45 WIB | French Ligue 1",
+    "description": "🔴 LIVE 1st Half (0-0) | French Ligue 1",
     "leagueName": "French Ligue 1",
     "sportName": "Sepak Bola",
     "team1Name": "OGC Nice",
