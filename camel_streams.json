@@ -2,7 +2,7 @@
   "camel_k82rekh2vgwlrep": {
     "channelName": "Houston Dynamo vs San Jose Earthquakes",
     "contentType": "event_solo",
-    "description": "🔴 LIVE Half Time (2-0) | United States Major League Soccer",
+    "description": "🔴 LIVE 2nd Half (2-0) | United States Major League Soccer",
     "leagueName": "United States Major League Soccer",
     "sportName": "Sepak Bola",
     "team1Name": "Houston Dynamo",
@@ -23,7 +23,7 @@
   "camel_jw2r09hkdjezrz8": {
     "channelName": "Paris Saint Germain vs Lorient",
     "contentType": "event_solo",
-    "description": "🔴 LIVE Half Time (1-0) | French Ligue 1",
+    "description": "🔴 LIVE 2nd Half (1-0) | French Ligue 1",
     "leagueName": "French Ligue 1",
     "sportName": "Sepak Bola",
     "team1Name": "Paris Saint Germain",
@@ -44,7 +44,7 @@
   "camel_1l4rjnh9p071m7v": {
     "channelName": "KVSK Lommel vs Zulte-Waregem",
     "contentType": "event_solo",
-    "description": "🔴 LIVE Half Time (0-0) | Belgian Pro League",
+    "description": "🔴 LIVE 2nd Half (0-1) | Belgian Pro League",
     "leagueName": "Belgian Pro League",
     "sportName": "Sepak Bola",
     "team1Name": "KVSK Lommel",
@@ -65,7 +65,7 @@
   "camel_318q66hxd493qo9": {
     "channelName": "Havre Athletic Club vs RC Strasbourg Alsace",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 1st Half (0-1) | French Ligue 1",
+    "description": "🔴 LIVE Half Time (0-1) | French Ligue 1",
     "leagueName": "French Ligue 1",
     "sportName": "Sepak Bola",
     "team1Name": "Havre Athletic Club",
@@ -107,7 +107,7 @@
   "camel_dn1m1ghld35dmoe": {
     "channelName": "Le Mans vs LOSC Lille",
     "contentType": "event_solo",
-    "description": "🔴 LIVE Half Time (1-0) | French Ligue 1",
+    "description": "🔴 LIVE 2nd Half (1-0) | French Ligue 1",
     "leagueName": "French Ligue 1",
     "sportName": "Sepak Bola",
     "team1Name": "Le Mans",
@@ -128,7 +128,7 @@
   "camel_l5ergph4jezxr8k": {
     "channelName": "OGC Nice vs Troyes",
     "contentType": "event_solo",
-    "description": "🔴 LIVE Half Time (2-1) | French Ligue 1",
+    "description": "🔴 LIVE 2nd Half (2-1) | French Ligue 1",
     "leagueName": "French Ligue 1",
     "sportName": "Sepak Bola",
     "team1Name": "OGC Nice",
@@ -149,7 +149,7 @@
   "camel_ednm9whw4e0jryo": {
     "channelName": "Real Madrid vs Deportivo Alavés",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 1st Half (0-1) | Spanish La Liga",
+    "description": "🔴 LIVE Half Time (0-1) | Spanish La Liga",
     "leagueName": "Spanish La Liga",
     "sportName": "Sepak Bola",
     "team1Name": "Real Madrid",
@@ -170,7 +170,7 @@
   "camel_y0or5jh8y3jdqwz": {
     "channelName": "Vitoria Guimaraes vs CF Estrela Amadora SAD",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 1st Half (0-0) | Portuguese Primera Liga",
+    "description": "🔴 LIVE 1st Half (1-0) | Portuguese Primera Liga",
     "leagueName": "Portuguese Primera Liga",
     "sportName": "Sepak Bola",
     "team1Name": "Vitoria Guimaraes",
