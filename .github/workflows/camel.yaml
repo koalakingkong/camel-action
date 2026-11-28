@@ -1,0 +1,63 @@
+name: Обновление трансляций
+
+on:
+  schedule:
+    # Автоматический запуск каждые 20 минут
+    - cron: '*/20 * * * *'
+  workflow_dispatch: # Ручной запуск
+
+jobs:
+  sync-job:
+    name: Выполнение задачи
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      # 1. Загрузка основного репозитория
+      - name: Загрузка основного репозитория
+        uses: actions/checkout@v4
+
+      # 2. Загрузка приватного репозитория
+      - name: Загрузка приватного модуля
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ secrets.PRIVATE_REPO_NAME }}
+          token: ${{ secrets.GH_PAT }}
+          path: private_core
+
+      # 3. Настройка окружения Python
+      - name: Установка Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      # 4. Установка зависимостей
+      - name: Установка зависимостей
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests pillow firebase-admin
+
+      # 5. Запуск скрипта и синхронизация
+      - name: Обработка и синхронизация данных
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          FIREBASE_DATABASE_URL: ${{ secrets.FIREBASE_DATABASE_URL }}
+          CAMEL_CATEGORY_ID: ${{ secrets.CAMEL_CATEGORY_ID || '-camelSports' }}
+          CAMEL_CATEGORY_NAME: ${{ secrets.CAMEL_CATEGORY_NAME || 'CAMEL SPORTS' }}
+          CAMEL_CATEGORY_ORDER: ${{ secrets.CAMEL_CATEGORY_ORDER || '4' }}
+        run: |
+          if [ -f "private_core/camel.py" ]; then
+            python private_core/camel.py
+          else
+            python camel.py
+          fi
+
+      # 6. Сохранение кэша и отправка изменений
+      - name: Сохранение и отправка файлов
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add banner_cache.json camel_streams.json || true
+          git commit -m "chore: обновление кэша и данных [skip ci]" || echo "Нет новых изменений"
+          git push || true
