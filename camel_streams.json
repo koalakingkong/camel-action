@@ -128,7 +128,7 @@
   "camel_l5ergph4jezxr8k": {
     "channelName": "OGC Nice vs Troyes",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 2nd Half (3-1) | French Ligue 1",
+    "description": "🔴 LIVE 2nd Half (4-1) | French Ligue 1",
     "leagueName": "French Ligue 1",
     "sportName": "Sepak Bola",
     "team1Name": "OGC Nice",
@@ -149,7 +149,7 @@
   "camel_ednm9whw4e0jryo": {
     "channelName": "Real Madrid vs Deportivo Alavés",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 2nd Half (0-1) | Spanish La Liga",
+    "description": "🔴 LIVE 2nd Half (0-2) | Spanish La Liga",
     "leagueName": "Spanish La Liga",
     "sportName": "Sepak Bola",
     "team1Name": "Real Madrid",
@@ -170,8 +170,8 @@
   "camel_y0or5jh8y3jdqwz": {
     "channelName": "Vitoria Guimaraes vs CF Estrela Amadora SAD",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 1st Half (1-0) | Portuguese Primeria Liga",
-    "leagueName": "Portuguese Primeria Liga",
+    "description": "🔴 LIVE 1st Half (1-1) | Portuguese Primera Liga",
+    "leagueName": "Portuguese Primera Liga",
     "sportName": "Sepak Bola",
     "team1Name": "Vitoria Guimaraes",
     "team2Name": "CF Estrela Amadora SAD",
@@ -737,8 +737,8 @@
   "camel_3glrw7hn2y04qdy": {
     "channelName": "Gil Vicente vs Estoril",
     "contentType": "event_solo",
-    "description": "30/11 01:00 WIB | Portuguese Primeria Liga",
-    "leagueName": "Portuguese Primeria Liga",
+    "description": "30/11 01:00 WIB | Portuguese Primera Liga",
+    "leagueName": "Portuguese Primera Liga",
     "sportName": "Sepak Bola",
     "team1Name": "Gil Vicente",
     "team2Name": "Estoril",
@@ -821,8 +821,8 @@
   "camel_pxwrxlhy8j7yryk": {
     "channelName": "FC Porto vs Sporting CP",
     "contentType": "event_solo",
-    "description": "30/11 03:30 WIB | Portuguese Primeria Liga",
-    "leagueName": "Portuguese Primeria Liga",
+    "description": "30/11 03:30 WIB | Portuguese Primera Liga",
+    "leagueName": "Portuguese Primera Liga",
     "sportName": "Sepak Bola",
     "team1Name": "FC Porto",
     "team2Name": "Sporting CP",
