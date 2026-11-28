@@ -23,7 +23,7 @@
   "camel_23xmvkh6zjdkqg8": {
     "channelName": "Ipswich Town vs Aston Villa",
     "contentType": "event_solo",
-    "description": "🔴 LIVE Half Time (1-2) | English Premier League",
+    "description": "🔴 LIVE 2nd Half (1-2) | English Premier League",
     "leagueName": "English Premier League",
     "sportName": "Sepak Bola",
     "team1Name": "Ipswich Town",
@@ -44,7 +44,7 @@
   "camel_x7lm7phjep7vm2w": {
     "channelName": "Elche CF vs Atletico Madrid",
     "contentType": "event_solo",
-    "description": "🔴 LIVE Half Time (1-3) | Spanish La Liga",
+    "description": "🔴 LIVE 2nd Half (2-3) | Spanish La Liga",
     "leagueName": "Spanish La Liga",
     "sportName": "Sepak Bola",
     "team1Name": "Elche CF",
@@ -65,7 +65,7 @@
   "camel_965mkyh87ko6r1g": {
     "channelName": "Charlotte FC vs Chicago Fire",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 1st Half (1-0) | United States Major League Soccer",
+    "description": "🔴 LIVE Half Time (1-0) | United States Major League Soccer",
     "leagueName": "United States Major League Soccer",
     "sportName": "Sepak Bola",
     "team1Name": "Charlotte FC",
@@ -86,8 +86,8 @@
   "camel_dj2ryohl6g54q1z": {
     "channelName": "Viseu vs Alverca",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 1st Half (0-0) | Portuguese Primeria Liga",
-    "leagueName": "Portuguese Primeria Liga",
+    "description": "🔴 LIVE 1st Half (0-0) | Portuguese Primera Liga",
+    "leagueName": "Portuguese Primera Liga",
     "sportName": "Sepak Bola",
     "team1Name": "Viseu",
     "team2Name": "Alverca",
@@ -275,8 +275,8 @@
   "camel_y0or5jh8y3jdqwz": {
     "channelName": "Vitoria Guimaraes vs CF Estrela Amadora SAD",
     "contentType": "event_solo",
-    "description": "29/11 03:30 WIB | Portuguese Primeria Liga",
-    "leagueName": "Portuguese Primeria Liga",
+    "description": "29/11 03:30 WIB | Portuguese Primera Liga",
+    "leagueName": "Portuguese Primera Liga",
     "sportName": "Sepak Bola",
     "team1Name": "Vitoria Guimaraes",
     "team2Name": "CF Estrela Amadora SAD",
@@ -842,8 +842,8 @@
   "camel_3glrw7hn2y04qdy": {
     "channelName": "Gil Vicente vs Estoril",
     "contentType": "event_solo",
-    "description": "30/11 01:00 WIB | Portuguese Primeria Liga",
-    "leagueName": "Portuguese Primeria Liga",
+    "description": "30/11 01:00 WIB | Portuguese Primera Liga",
+    "leagueName": "Portuguese Primera Liga",
     "sportName": "Sepak Bola",
     "team1Name": "Gil Vicente",
     "team2Name": "Estoril",
@@ -926,8 +926,8 @@
   "camel_pxwrxlhy8j7yryk": {
     "channelName": "FC Porto vs Sporting CP",
     "contentType": "event_solo",
-    "description": "30/11 03:30 WIB | Portuguese Primeria Liga",
-    "leagueName": "Portuguese Primeria Liga",
+    "description": "30/11 03:30 WIB | Portuguese Primera Liga",
+    "leagueName": "Portuguese Primera Liga",
     "sportName": "Sepak Bola",
     "team1Name": "FC Porto",
     "team2Name": "Sporting CP",
