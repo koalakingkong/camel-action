@@ -2,7 +2,7 @@
   "camel_4wyrn4h614jnq86": {
     "channelName": "Lyon vs AS Monaco",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 2nd Half (1-1) | French Ligue 1",
+    "description": "🔴 LIVE 2nd Half (1-2) | French Ligue 1",
     "leagueName": "French Ligue 1",
     "sportName": "Sepak Bola",
     "team1Name": "Lyon",
@@ -23,7 +23,7 @@
   "camel_k82rekhg410vrep": {
     "channelName": "Real Sociedad vs Sevilla FC",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 2nd Half (0-2) | Spanish La Liga",
+    "description": "🔴 LIVE 2nd Half (1-2) | Spanish La Liga",
     "leagueName": "Spanish La Liga",
     "sportName": "Sepak Bola",
     "team1Name": "Real Sociedad",
@@ -44,8 +44,8 @@
   "camel_pxwrxlhy8j7yryk": {
     "channelName": "FC Porto vs Sporting CP",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 1st Half (2-0) | Portuguese Primera Liga",
-    "leagueName": "Portuguese Primera Liga",
+    "description": "🔴 LIVE 1st Half (2-0) | Portuguese Primeria Liga",
+    "leagueName": "Portuguese Primeria Liga",
     "sportName": "Sepak Bola",
     "team1Name": "FC Porto",
     "team2Name": "Sporting CP",
@@ -128,8 +128,8 @@
   "camel_6ypq3nhvywg3md7": {
     "channelName": "Casa Pia AC vs Sporting Braga",
     "contentType": "event_solo",
-    "description": "01/12 03:15 WIB | Portuguese Primera Liga",
-    "leagueName": "Portuguese Primera Liga",
+    "description": "01/12 03:15 WIB | Portuguese Primeria Liga",
+    "leagueName": "Portuguese Primeria Liga",
     "sportName": "Sepak Bola",
     "team1Name": "Casa Pia AC",
     "team2Name": "Sporting Braga",
@@ -149,8 +149,8 @@
   "camel_8yomo4h1lv9gq0j": {
     "channelName": "Benfica vs FC Famalicao",
     "contentType": "event_solo",
-    "description": "01/12 03:15 WIB | Portuguese Primera Liga",
-    "leagueName": "Portuguese Primera Liga",
+    "description": "01/12 03:15 WIB | Portuguese Primeria Liga",
+    "leagueName": "Portuguese Primeria Liga",
     "sportName": "Sepak Bola",
     "team1Name": "Benfica",
     "team2Name": "FC Famalicao",
