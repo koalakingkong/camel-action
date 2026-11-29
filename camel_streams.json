@@ -23,7 +23,7 @@
   "camel_zp5rzghge9kjq82": {
     "channelName": "Royal Antwerp vs Anderlecht",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 2nd Half (0-0) | Belgian Pro League",
+    "description": "🔴 LIVE 2nd Half (0-1) | Belgian Pro League",
     "leagueName": "Belgian Pro League",
     "sportName": "Sepak Bola",
     "team1Name": "Royal Antwerp",
@@ -44,7 +44,7 @@
   "camel_3glrw7hn5opnqdy": {
     "channelName": "RC Deportivo vs FC Barcelona",
     "contentType": "event_solo",
-    "description": "🔴 LIVE Half Time (1-2) | Spanish La Liga",
+    "description": "🔴 LIVE 2nd Half (1-3) | Spanish La Liga",
     "leagueName": "Spanish La Liga",
     "sportName": "Sepak Bola",
     "team1Name": "RC Deportivo",
@@ -170,8 +170,8 @@
   "camel_3glrw7hn2y04qdy": {
     "channelName": "Gil Vicente vs Estoril",
     "contentType": "event_solo",
-    "description": "30/11 01:00 WIB | Portuguese Primeria Liga",
-    "leagueName": "Portuguese Primeria Liga",
+    "description": "30/11 01:00 WIB | Portuguese Primera Liga",
+    "leagueName": "Portuguese Primera Liga",
     "sportName": "Sepak Bola",
     "team1Name": "Gil Vicente",
     "team2Name": "Estoril",
@@ -254,8 +254,8 @@
   "camel_pxwrxlhy8j7yryk": {
     "channelName": "FC Porto vs Sporting CP",
     "contentType": "event_solo",
-    "description": "30/11 03:30 WIB | Portuguese Primeria Liga",
-    "leagueName": "Portuguese Primeria Liga",
+    "description": "30/11 03:30 WIB | Portuguese Primera Liga",
+    "leagueName": "Portuguese Primera Liga",
     "sportName": "Sepak Bola",
     "team1Name": "FC Porto",
     "team2Name": "Sporting CP",
@@ -338,8 +338,8 @@
   "camel_6ypq3nhvywg3md7": {
     "channelName": "Casa Pia AC vs Sporting Braga",
     "contentType": "event_solo",
-    "description": "01/12 03:15 WIB | Portuguese Primeria Liga",
-    "leagueName": "Portuguese Primeria Liga",
+    "description": "01/12 03:15 WIB | Portuguese Primera Liga",
+    "leagueName": "Portuguese Primera Liga",
     "sportName": "Sepak Bola",
     "team1Name": "Casa Pia AC",
     "team2Name": "Sporting Braga",
@@ -359,8 +359,8 @@
   "camel_8yomo4h1lv9gq0j": {
     "channelName": "Benfica vs FC Famalicao",
     "contentType": "event_solo",
-    "description": "01/12 03:15 WIB | Portuguese Primeria Liga",
-    "leagueName": "Portuguese Primeria Liga",
+    "description": "01/12 03:15 WIB | Portuguese Primera Liga",
+    "leagueName": "Portuguese Primera Liga",
     "sportName": "Sepak Bola",
     "team1Name": "Benfica",
     "team2Name": "FC Famalicao",
