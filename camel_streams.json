@@ -2,7 +2,7 @@
   "camel_3glrw7hn5opnqdy": {
     "channelName": "RC Deportivo vs FC Barcelona",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 2nd Half (1-4) | Spanish La Liga",
+    "description": "🔴 LIVE 2nd Half (1-5) | Spanish La Liga",
     "leagueName": "Spanish La Liga",
     "sportName": "Sepak Bola",
     "team1Name": "RC Deportivo",
@@ -23,7 +23,7 @@
   "camel_2y8m4zh5yx9kql0": {
     "channelName": "Fenerbahce vs Erzurumspor FK",
     "contentType": "event_solo",
-    "description": "🔴 LIVE Half Time (0-0) | Turkish Super League",
+    "description": "🔴 LIVE 2nd Half (0-0) | Turkish Super League",
     "leagueName": "Turkish Super League",
     "sportName": "Sepak Bola",
     "team1Name": "Fenerbahce",
@@ -44,7 +44,7 @@
   "camel_l7oqdehgz0v5r51": {
     "channelName": "Toulouse FC vs Stade Rennais FC",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 1st Half (2-0) | French Ligue 1",
+    "description": "🔴 LIVE Half Time (2-0) | French Ligue 1",
     "leagueName": "French Ligue 1",
     "sportName": "Sepak Bola",
     "team1Name": "Toulouse FC",
@@ -65,7 +65,7 @@
   "camel_6ypq3nhvdo5pmd7": {
     "channelName": "Arsenal vs Manchester City",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 1st Half (0-0) | English Premier League",
+    "description": "🔴 LIVE 1st Half (0-1) | English Premier League",
     "leagueName": "English Premier League",
     "sportName": "Sepak Bola",
     "team1Name": "Arsenal",
@@ -128,8 +128,8 @@
   "camel_3glrw7hn2y04qdy": {
     "channelName": "Gil Vicente vs Estoril",
     "contentType": "event_solo",
-    "description": "30/11 01:00 WIB | Portuguese Primera Liga",
-    "leagueName": "Portuguese Primera Liga",
+    "description": "30/11 01:00 WIB | Portuguese Primeria Liga",
+    "leagueName": "Portuguese Primeria Liga",
     "sportName": "Sepak Bola",
     "team1Name": "Gil Vicente",
     "team2Name": "Estoril",
@@ -212,8 +212,8 @@
   "camel_pxwrxlhy8j7yryk": {
     "channelName": "FC Porto vs Sporting CP",
     "contentType": "event_solo",
-    "description": "30/11 03:30 WIB | Portuguese Primera Liga",
-    "leagueName": "Portuguese Primera Liga",
+    "description": "30/11 03:30 WIB | Portuguese Primeria Liga",
+    "leagueName": "Portuguese Primeria Liga",
     "sportName": "Sepak Bola",
     "team1Name": "FC Porto",
     "team2Name": "Sporting CP",
@@ -296,8 +296,8 @@
   "camel_6ypq3nhvywg3md7": {
     "channelName": "Casa Pia AC vs Sporting Braga",
     "contentType": "event_solo",
-    "description": "01/12 03:15 WIB | Portuguese Primera Liga",
-    "leagueName": "Portuguese Primera Liga",
+    "description": "01/12 03:15 WIB | Portuguese Primeria Liga",
+    "leagueName": "Portuguese Primeria Liga",
     "sportName": "Sepak Bola",
     "team1Name": "Casa Pia AC",
     "team2Name": "Sporting Braga",
@@ -317,8 +317,8 @@
   "camel_8yomo4h1lv9gq0j": {
     "channelName": "Benfica vs FC Famalicao",
     "contentType": "event_solo",
-    "description": "01/12 03:15 WIB | Portuguese Primera Liga",
-    "leagueName": "Portuguese Primera Liga",
+    "description": "01/12 03:15 WIB | Portuguese Primeria Liga",
+    "leagueName": "Portuguese Primeria Liga",
     "sportName": "Sepak Bola",
     "team1Name": "Benfica",
     "team2Name": "FC Famalicao",
