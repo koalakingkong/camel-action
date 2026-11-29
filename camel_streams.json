@@ -44,7 +44,7 @@
   "camel_3glrw7hne515qdy": {
     "channelName": "Brighton & Hove Albion vs Newcastle United",
     "contentType": "event_solo",
-    "description": "🔴 LIVE Half Time (0-1) | English Premier League",
+    "description": "🔴 LIVE 2nd Half (0-1) | English Premier League",
     "leagueName": "English Premier League",
     "sportName": "Sepak Bola",
     "team1Name": "Brighton & Hove Albion",
@@ -65,7 +65,7 @@
   "camel_dn1m1ghldznlmoe": {
     "channelName": "Sunderland vs Tottenham Hotspur",
     "contentType": "event_solo",
-    "description": "🔴 LIVE Half Time (0-1) | English Premier League",
+    "description": "🔴 LIVE 2nd Half (0-1) | English Premier League",
     "leagueName": "English Premier League",
     "sportName": "Sepak Bola",
     "team1Name": "Sunderland",
@@ -86,7 +86,7 @@
   "camel_x7lm7phjdeo6m2w": {
     "channelName": "Crystal Palace vs Hull City",
     "contentType": "event_solo",
-    "description": "🔴 LIVE Half Time (0-1) | English Premier League",
+    "description": "🔴 LIVE 2nd Half (0-2) | English Premier League",
     "leagueName": "English Premier League",
     "sportName": "Sepak Bola",
     "team1Name": "Crystal Palace",
@@ -107,7 +107,7 @@
   "camel_4wyrn4h61nwzq86": {
     "channelName": "Fulham vs AFC Bournemouth",
     "contentType": "event_solo",
-    "description": "🔴 LIVE Half Time (1-1) | English Premier League",
+    "description": "🔴 LIVE 2nd Half (1-2) | English Premier League",
     "leagueName": "English Premier League",
     "sportName": "Sepak Bola",
     "team1Name": "Fulham",
@@ -296,8 +296,8 @@
   "camel_3glrw7hn2y04qdy": {
     "channelName": "Gil Vicente vs Estoril",
     "contentType": "event_solo",
-    "description": "30/11 01:00 WIB | Portuguese Primeria Liga",
-    "leagueName": "Portuguese Primeria Liga",
+    "description": "30/11 01:00 WIB | Portuguese Primera Liga",
+    "leagueName": "Portuguese Primera Liga",
     "sportName": "Sepak Bola",
     "team1Name": "Gil Vicente",
     "team2Name": "Estoril",
@@ -380,8 +380,8 @@
   "camel_pxwrxlhy8j7yryk": {
     "channelName": "FC Porto vs Sporting CP",
     "contentType": "event_solo",
-    "description": "30/11 03:30 WIB | Portuguese Primeria Liga",
-    "leagueName": "Portuguese Primeria Liga",
+    "description": "30/11 03:30 WIB | Portuguese Primera Liga",
+    "leagueName": "Portuguese Primera Liga",
     "sportName": "Sepak Bola",
     "team1Name": "FC Porto",
     "team2Name": "Sporting CP",
