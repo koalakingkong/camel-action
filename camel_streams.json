@@ -2,7 +2,7 @@
   "camel_6ypq3nhvjyw5md7": {
     "channelName": "Borneo FC Samarinda vs Persatuan sepak bola Indonesia Kediri",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 2nd Half (2-2) | Indonesian Super League",
+    "description": "🔴 LIVE 2nd Half (3-2) | Indonesian Super League",
     "leagueName": "Indonesian Super League",
     "sportName": "Sepak Bola",
     "team1Name": "Borneo FC Samarinda",
@@ -44,7 +44,7 @@
   "camel_k82rekhgd4k8rep": {
     "channelName": "Sint-Truidense vs Racing Genk",
     "contentType": "event_solo",
-    "description": "🔴 LIVE Half Time (1-0) | Belgian Pro League",
+    "description": "🔴 LIVE 2nd Half (1-0) | Belgian Pro League",
     "leagueName": "Belgian Pro League",
     "sportName": "Sepak Bola",
     "team1Name": "Sint-Truidense",
@@ -65,7 +65,7 @@
   "camel_dj2ryohl640oq1z": {
     "channelName": "Eyupspor vs İstanbul Başakşehir FK",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 1st Half (0-2) | Turkish Super League",
+    "description": "🔴 LIVE 1st Half (1-3) | Turkish Super League",
     "leagueName": "Turkish Super League",
     "sportName": "Sepak Bola",
     "team1Name": "Eyupspor",
@@ -401,8 +401,8 @@
   "camel_3glrw7hn2y04qdy": {
     "channelName": "Gil Vicente vs Estoril",
     "contentType": "event_solo",
-    "description": "30/11 01:00 WIB | Portuguese Primera Liga",
-    "leagueName": "Portuguese Primera Liga",
+    "description": "30/11 01:00 WIB | Portuguese Primeria Liga",
+    "leagueName": "Portuguese Primeria Liga",
     "sportName": "Sepak Bola",
     "team1Name": "Gil Vicente",
     "team2Name": "Estoril",
@@ -485,8 +485,8 @@
   "camel_pxwrxlhy8j7yryk": {
     "channelName": "FC Porto vs Sporting CP",
     "contentType": "event_solo",
-    "description": "30/11 03:30 WIB | Portuguese Primera Liga",
-    "leagueName": "Portuguese Primera Liga",
+    "description": "30/11 03:30 WIB | Portuguese Primeria Liga",
+    "leagueName": "Portuguese Primeria Liga",
     "sportName": "Sepak Bola",
     "team1Name": "FC Porto",
     "team2Name": "Sporting CP",
