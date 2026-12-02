@@ -2,7 +2,7 @@
   "camel_1l4rjnh9p0xem7v": {
     "channelName": "Liverpool vs Sunderland",
     "contentType": "event_solo",
-    "description": "🔴 LIVE Half Time (1-1) | English Premier League",
+    "description": "🔴 LIVE 2nd Half (1-1) | English Premier League",
     "leagueName": "English Premier League",
     "sportName": "Sepak Bola",
     "team1Name": "Liverpool",
@@ -23,7 +23,7 @@
   "camel_8yomo4h1jo2pq0j": {
     "channelName": "Chelsea vs Crystal Palace",
     "contentType": "event_solo",
-    "description": "🔴 LIVE Half Time (0-0) | English Premier League",
+    "description": "🔴 LIVE 2nd Half (0-1) | English Premier League",
     "leagueName": "English Premier League",
     "sportName": "Sepak Bola",
     "team1Name": "Chelsea",
@@ -44,7 +44,7 @@
   "camel_ednm9whwl4v6ryo": {
     "channelName": "Manchester City vs Leeds United",
     "contentType": "event_solo",
-    "description": "🔴 LIVE Half Time (2-0) | English Premier League",
+    "description": "🔴 LIVE 2nd Half (2-0) | English Premier League",
     "leagueName": "English Premier League",
     "sportName": "Sepak Bola",
     "team1Name": "Manchester City",
@@ -86,7 +86,7 @@
   "camel_6ypq3nhvdpk6md7": {
     "channelName": "Rangers F.C. vs Dundee United",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 1st Half (1-0) | Scottish Premiership",
+    "description": "🔴 LIVE Half Time (1-0) | Scottish Premiership",
     "leagueName": "Scottish Premiership",
     "sportName": "Sepak Bola",
     "team1Name": "Rangers F.C.",
@@ -107,7 +107,7 @@
   "camel_l5ergphko8ver8k": {
     "channelName": "Eintracht Frankfurt vs Borussia Dortmund",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 1st Half (1-0) | DFB Pokal",
+    "description": "🔴 LIVE Half Time (1-0) | DFB Pokal",
     "leagueName": "DFB Pokal",
     "sportName": "Sepak Bola",
     "team1Name": "Eintracht Frankfurt",
@@ -254,7 +254,7 @@
   "camel_pxwrxlhyove2ryk": {
     "channelName": "FC Barcelona vs Atletico Madrid",
     "contentType": "event_solo",
-    "description": "03/12 03:30 WIB | Spanish La Liga",
+    "description": "🔴 LIVE 1st Half (0-0) | Spanish La Liga",
     "leagueName": "Spanish La Liga",
     "sportName": "Sepak Bola",
     "team1Name": "FC Barcelona",
