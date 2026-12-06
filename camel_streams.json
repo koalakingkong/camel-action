@@ -2,7 +2,7 @@
   "camel_8yomo4h1jvneq0j": {
     "channelName": "Marseille vs OGC Nice",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 2nd Half (0-1) | French Ligue 1",
+    "description": "🔴 LIVE 2nd Half (0-0) | French Ligue 1",
     "leagueName": "French Ligue 1",
     "sportName": "Sepak Bola",
     "team1Name": "Marseille",
@@ -23,7 +23,7 @@
   "camel_x7lm7phjep3vm2w": {
     "channelName": "Atletico Madrid vs Real Betis",
     "contentType": "event_solo",
-    "description": "🔴 LIVE Half Time (2-1) | Spanish La Liga",
+    "description": "🔴 LIVE 2nd Half (2-2) | Spanish La Liga",
     "leagueName": "Spanish La Liga",
     "sportName": "Sepak Bola",
     "team1Name": "Atletico Madrid",
@@ -72,13 +72,13 @@
     "team2Name": "St. Louis City SC",
     "team1Logo": "https://img.thesports.com/football/team/e829da6b3050ec03f3c8715690ec39c4.png",
     "team2Logo": "https://img.thesports.com/football/team/8adf954bc3f72a6287b83d3b946b7d0b.png",
-    "endTime": 1796598900000,
+    "endTime": 1796599200000,
     "linkedChannelId": "camel_3glrw7h41z1kqdy",
     "logoUrl": "https://iili.io/oor1viF.png",
     "order": 4,
     "playerType": "internal",
     "referer": "https://www.camel1.tv/",
-    "startTime": 1796589900000,
+    "startTime": 1796590200000,
     "streamUrl": "https://www.camel1.tv/football/match-fc-dallas-vs-st-louis-city-sc/live/3glrw7h41z1kqdy",
     "vip": false,
     "userAgent": "Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Mobile Safari/537.36"
