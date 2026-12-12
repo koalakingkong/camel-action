@@ -2,7 +2,7 @@
   "camel_3glrw7hn5l72qdy": {
     "channelName": "FC Köln vs RB Leipzig",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 1st Half (3-1) | Bundesliga",
+    "description": "🔴 LIVE 2nd Half (3-1) | Bundesliga",
     "leagueName": "Bundesliga",
     "sportName": "Sepak Bola",
     "team1Name": "FC Köln",
@@ -23,7 +23,7 @@
   "camel_4jwq2ghnj0evm0v": {
     "channelName": "Borussia Dortmund vs FC Augsburg",
     "contentType": "event_solo",
-    "description": "🔴 LIVE Half Time (4-0) | Bundesliga",
+    "description": "🔴 LIVE 2nd Half (4-1) | Bundesliga",
     "leagueName": "Bundesliga",
     "sportName": "Sepak Bola",
     "team1Name": "Borussia Dortmund",
@@ -149,7 +149,7 @@
   "camel_jw2r09hkdvz2rz8": {
     "channelName": "KV Kortrijk vs KVSK Lommel",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 1st Half (0-0) | Belgian Pro League",
+    "description": "🔴 LIVE 1st Half (0-1) | Belgian Pro League",
     "leagueName": "Belgian Pro League",
     "sportName": "Sepak Bola",
     "team1Name": "KV Kortrijk",
@@ -170,7 +170,7 @@
   "camel_dj2ryohl0215q1z": {
     "channelName": "Villarreal CF vs Rayo Vallecano",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 1st Half (0-0) | Spanish La Liga",
+    "description": "🔴 LIVE 1st Half (1-0) | Spanish La Liga",
     "leagueName": "Spanish La Liga",
     "sportName": "Sepak Bola",
     "team1Name": "Villarreal CF",
@@ -191,7 +191,7 @@
   "camel_l5ergph4xeypr8k": {
     "channelName": "Estoril vs Santa Clara",
     "contentType": "event_solo",
-    "description": "12/12 22:30 WIB | Portuguese Primeria Liga",
+    "description": "🔴 LIVE 1st Half (0-0) | Portuguese Primeria Liga",
     "leagueName": "Portuguese Primeria Liga",
     "sportName": "Sepak Bola",
     "team1Name": "Estoril",
