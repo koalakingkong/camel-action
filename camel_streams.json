@@ -2,7 +2,7 @@
   "camel_k82rekhgd407rep": {
     "channelName": "Newcastle United vs Nottingham Forest",
     "contentType": "event_solo",
-    "description": "🔴 LIVE Half Time (2-0) | English Premier League",
+    "description": "🔴 LIVE 2nd Half (2-1) | English Premier League",
     "leagueName": "English Premier League",
     "sportName": "Sepak Bola",
     "team1Name": "Newcastle United",
@@ -23,7 +23,7 @@
   "camel_l7oqdehgzkx4r51": {
     "channelName": "Coventry City vs Brentford",
     "contentType": "event_solo",
-    "description": "🔴 LIVE Half Time (1-2) | English Premier League",
+    "description": "🔴 LIVE 2nd Half (1-2) | English Premier League",
     "leagueName": "English Premier League",
     "sportName": "Sepak Bola",
     "team1Name": "Coventry City",
@@ -44,7 +44,7 @@
   "camel_x7lm7phjde33m2w": {
     "channelName": "Fulham vs Arsenal",
     "contentType": "event_solo",
-    "description": "🔴 LIVE Half Time (1-2) | English Premier League",
+    "description": "🔴 LIVE 2nd Half (1-2) | English Premier League",
     "leagueName": "English Premier League",
     "sportName": "Sepak Bola",
     "team1Name": "Fulham",
@@ -65,7 +65,7 @@
   "camel_x7lm7phjde3pm2w": {
     "channelName": "Crystal Palace vs AFC Bournemouth",
     "contentType": "event_solo",
-    "description": "🔴 LIVE Half Time (0-0) | English Premier League",
+    "description": "🔴 LIVE 2nd Half (0-0) | English Premier League",
     "leagueName": "English Premier League",
     "sportName": "Sepak Bola",
     "team1Name": "Crystal Palace",
@@ -86,7 +86,7 @@
   "camel_y39mp1h68n0lmoj": {
     "channelName": "Manchester United vs Sunderland",
     "contentType": "event_solo",
-    "description": "🔴 LIVE Half Time (1-0) | English Premier League",
+    "description": "🔴 LIVE 2nd Half (1-0) | English Premier League",
     "leagueName": "English Premier League",
     "sportName": "Sepak Bola",
     "team1Name": "Manchester United",
@@ -107,7 +107,7 @@
   "camel_n54qllhnyw3dqvy": {
     "channelName": "Rangers F.C. vs Dundee F.C.",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 1st Half (2-0) | Scottish Premiership",
+    "description": "🔴 LIVE Half Time (2-0) | Scottish Premiership",
     "leagueName": "Scottish Premiership",
     "sportName": "Sepak Bola",
     "team1Name": "Rangers F.C.",
@@ -149,7 +149,7 @@
   "camel_8yomo4h1jog7q0j": {
     "channelName": "Aston Villa vs Liverpool",
     "contentType": "event_solo",
-    "description": "🔴 LIVE 1st Half (0-0) | English Premier League",
+    "description": "🔴 LIVE 1st Half (1-0) | English Premier League",
     "leagueName": "English Premier League",
     "sportName": "Sepak Bola",
     "team1Name": "Aston Villa",
